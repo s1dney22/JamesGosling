@@ -188,3 +188,13 @@ textarea {
     border: white solid 1px;
     background-color: #97afff;
 }
+#contact-form select,
+#contact-form textarea {
+    box-sizing: content-box;
+    width: 250px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: white solid 1px;
+    background-color: #97afff;
+}
+    
