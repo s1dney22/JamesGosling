@@ -57,3 +57,134 @@ dd {
 li {
     font-size: 1.5rem;
 }
+
+main img {
+    border: 5px solid #000;
+}
+.custom-link {
+    color: rgb(35, 22, 218);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.custom-link:hover {
+    color: aquamarine;  
+    text-decoration: underline;
+}
+.custom-link:focus {
+    color: plum;
+    text-decoration: underline;
+}
+.list li:nth-child(1) { background-color: #a0a0a0; }
+.list li:nth-child(2) { background-color: #b2b2b2; }
+.list li:nth-child(3) { background-color: #a0a0a0; }
+.list li:nth-child(4) { background-color: #c3aec5; }
+.important::before {
+  content: "Важно!: ";
+  color: #b46eee;       
+  font-weight: bold;   
+  margin-right: 4px;    
+}
+li:lang(en) {
+    font-style: italic;  
+    font-weight: bold;      
+    color: #292929;
+  }
+  .container p {
+  color: whitesmoke;
+}
+footer img {
+  border: 2px solid #ffffff;
+  border-radius: 50%;       
+  padding: 5px;       
+}
+h1 {
+      font-family: 'Tiny5', ital;
+    }
+    /*---Пример таблицы и формы----*/
+.my-table {
+    border: solid 5px;
+    border-collapse: collapse;
+}
+.my-table td,
+.my-table th {
+    border: solid black 1px;
+    padding: 10px 25px
+}
+.my-table tbody tr:nth-child(odd) {
+    color: #577db3;
+}
+.my-table th:last-child,
+.my-table td:last-child {
+    text-align: right;
+    background-color: #dae5f5;
+}
+/* input {
+    background: #dae5f5;
+    color: #292929;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+input[type=submit] {
+    background: #292929;
+    color: aliceblue;
+    cursor: pointer;
+}
+input[type=submit]:hover {
+    background: #82aeeb;
+    color: aliceblue;
+}
+input[type=checkbox] {
+    background: #577db3;
+    accent-color: darkblue;
+}
+select {
+     background: #dae5f5;
+     color: #292929;
+     border-radius: 10px;
+     padding: 10px;
+     margin-bottom: 20px;
+     width: 180px;
+}
+textarea {
+    background: #dae5f5;
+    color: #292929;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+    width: 200px;
+}
+input,
+select,
+textarea {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+} */
+#contact-form input[type="text"]{
+    height: 20px;
+    width: 250px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: white solid 1px;
+    background-color: #97afff;
+}
+#contact-form input[type="submit"] {
+    width: 262px;
+    padding: 8px;
+    background-color: #26447c;
+    color: #ffffff;
+    font-style: italic;
+    cursor: pointer;
+}
+#contact-form input[type="submit"]:hover {
+    background-color: #97afff;
+}
+#contact-form input[type="email"]{
+    height: 20px;
+    width: 250px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: white solid 1px;
+    background-color: #97afff;
+}

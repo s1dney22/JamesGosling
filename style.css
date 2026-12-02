@@ -38,3 +38,26 @@ h3 {
     text-align: center;
 
 }
+img {
+    border: 5px solid #00c853;
+}
+nav ul {
+  display: inline-block;
+  padding: 8px 12px;
+  color: #1f2937;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.custom-link {
+    color: rgb(35, 22, 218);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.custom-link:hover {
+    color: aquamarine;  
+    text-decoration: underline;
+}
+.sparse-text {
+  letter-spacing: 8px;
+}

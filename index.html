@@ -1,7 +1,10 @@
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Hind+Siliguri:wght@300;400;500;600;700&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -9,6 +12,15 @@
         rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content=" Ученый Джеймс Гослинг">
+    <meta name="description" content="Информация о ученом Джеймсе Гослинге">
+    <link rel="icon" type="image/ico" sizes="16x16" href="favicon.ico">
+    <meta property="og:title" content="Главная">
+<meta property="og:site_name" content="Джеймс Гослинг">
+<meta property="og:url" content="https://s1dney22.github.io/JamesGosling/">
+<meta property="og:description" content="Информация о ученом Джеймсе Гослинге">
+<meta property="og:image" content="https://s1dney22.github.io/JamesGosling/img/jg.jpg">
+
     <title>Джеймс Гослинг</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -16,11 +28,12 @@
 <body>
     <header>
         <h1>Джеймс Гослинг</h1>
-        <img src="img/user.svg" alt="логотип сайта" width="60px">
+        <img src="img/user.svg" alt="логотип сайта" width="60px" border: 3px solid #000000>
         <nav>
             <ul>
-                <li><a href="#about">Введение</a></li>
-                <li><a href="#list">Информация</a></li>
+                <li><a href="#about" class="custom-link">Введение</a></li>
+                <li><a href="#list" class="custom-link">Информация</a></li>
+                <li><a href="#svaz" class="custom-link">Обратная связь</a></li>
             </ul>
         </nav>
     </header>
@@ -29,11 +42,11 @@
             <h2>Введение</h2>
             <a download="" href="img/user.svg"><img src="img/jg.jpeg" alt="портрет" width="300px"></a>
             <blockquote cite="https://www.cossa.ru/evrone/293214/">
-                <b>«Не думаю, что очень важно, какой язык ты изучишь первым. Многие люди учат что-то одно и потом
+                <div class="container"><p>«Не думаю, что очень важно, какой язык ты изучишь первым. Многие люди учат что-то одно и потом
                         используют всю жизнь. Я думаю, каждый университет должен иметь у себя курс, в котором изучается
                         сравнение языков программирования. Например, в семестре у тебя пять задач на пяти разных языках
                         программирования. Это позволяет людям быстро их изучать, они ведь не настолько разные, и
-                        позволяет понять, что из них лучше подходит».</b>
+                        позволяет понять, что из них лучше подходит».</p></div>
                         <cite>Джеймс Гослинг</cite>
             </blockquote>
             <p>Жизнь и образованиеДжеймс Гослинг родился в 1955 году в Канаде (город Калгари), где с ранних лет увлекся
@@ -48,22 +61,61 @@
                 должности в таких технологических гигантах, как Google, Amazon Web Services (AWS) и стартапе Liquid
                 Robotics.</p>
         </section>
+        <section class="svaz" id="svaz">
+            <h2>Обратаня связь</h2>
+            <form id="contact-form" action="">
+                <div class="form__item">
+	<label for="topic">Тема</label><br>
+	<select name="topic" id="topic">
+		<option value="1">Заказать услугу</option>
+		<option value="2">Оставить отзыв/замечание</option>
+		<option value="3">Предложить сотрудничество</option>
+		<option value="4">Другое</option>
+	</select>
+</div>
+	<div class="form_item">
+        <label for="name">Имя</label><br>
+		<input name="name" id="name" placeholder="Введите имя" type="text" required>
+	</div>
+    <div class="form_item">
+        <label for="numb">Номер телефона</label><br>
+		<input name="numb" id="numb" placeholder="Введите номер телефона" type="text" required>
+	</div>
+	<div class="form_item">
+		<label for="email">Почта</label><br>
+		<input name="mail" id="mail" placeholder="Введите почту" type="email" required>
+	</div>
+    <label for="inf">Текст сообщения</label><br>
+    <textarea rows="4" name="info" id="info" placeholder="Введите текст" required></textarea><br>
+    <input type="checkbox" name="agreement"  id="agreement" required checked>
+    <label for="agreement">Cогласие на обработку данных...</label><br>
+	<div class="form_item">
+		<input type="submit">
+	</div>
+</form>
+        </section>
         <section class="articles" id="list">
             <h2>Информация</h2>
-            <ol>
-                <li><a href="article1.html">Биография</a></li>
-                <li>Основные достижения/изобретения</li>
-                <li><a href="article3.html">Интересные факты</a></li>
-                <li><a href="article2.html">Список терминов</a></li>
+            <ol class="list">
+                <li><a href="article1.html" class="custom-link">Биография</a></li>
+                <li><a href="article1.html" class="custom-link">Основные достижения, изобретения</a></li>
+                <li><a href="article3.html" class="custom-link">Интересные факты</a></li>
+                <li><a href="article2.html" class="important">Список терминов</a></li>
+                <li><a href="tabl.html"сustom-link">Таблица</a></li>
             </ol>
         </section>
     </main>
     <footer>
-        <p>&copy; Таужанов Тимур, 2026</p>
+        <p>&copy;<a href="https://midis.ru/" class="custom-link">Таужанов Тимур, 2026</a></p>
         <p>Вы также можете найти меня здесь</p>
-        <a href="tel:89292676722">8(929)-267-67-22</a><br>
-        <a href=":mail@mail.ru">mail@mail.ru</a>
+        <a href="tel:89292676722" class="custom-link">8(929)-267-67-22</a><br>
+        <a href="mailto:mail@mail.ru" class="custom-link">mail@mail.ru</a>
         <a target="_blank" href="https://midis.ru/"></a>
+          <img src="img/icons8-вконтакте-50.png" alt="vk">
+</a>
+<a href="https://web.telegram.org" class="photo-link"><img src="img/icons8-telegram-50.png" alt="tg"></a>
+<a href="https://www.whatsapp.com" class="photo-link"><img src="img/icons8-whatsapp-50.png" alt="wa">
+</a>
     </footer>
 </body>
 
